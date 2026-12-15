@@ -1,0 +1,29 @@
+/* 실제 서비스용 추가 스타일 (styles.css는 시안과 같음) */
+.subs{align-items:center}
+.subs .per{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.subs .per select{width:auto;min-height:40px;padding:6px 10px;font-size:15px}
+.scores button{min-width:0}
+.scores button small{font-family:'Pretendard Variable',Pretendard,sans-serif;font-size:12px;font-weight:500;margin-left:4px;opacity:.85}
+.it .ach,.it .pln{display:none}
+.it[data-score="3"] .ach,.it[data-score="4"] .ach,.it[data-score="5"] .ach{display:block}
+.it[data-score="1"] .pln,.it[data-score="2"] .pln{display:block}
+.gl{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.4fr) minmax(0,1fr) 90px 44px;gap:8px;align-items:start;padding:10px 0;border-bottom:1px solid var(--ln)}
+.gl.h{font-size:13px;color:var(--mut);font-weight:600;padding:4px 0}
+.gl textarea{min-height:46px}
+.gl .x{min-height:46px;padding:0;font-size:18px}
+@media(max-width:800px){.gl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gl.h{display:none}.gl>*:first-child{grid-column:1/-1}.gl .x{grid-column:2;justify-self:end;width:56px}}
+.fl a.tag{text-decoration:none;color:var(--ink)}
+.empty{padding:28px;text-align:center;color:var(--mut);background:var(--pn);border:1px dashed var(--ln);border-radius:16px}
+.mini{font-size:13px;color:var(--mut)}
+.err{color:var(--bad);font-weight:600}
+td .sm,td button{min-height:36px}
+.pill{display:inline-flex;gap:4px;flex-wrap:wrap}
+.lst-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+dialog{border:0;border-radius:16px;padding:22px;max-width:min(520px,92vw);background:var(--pn);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(11,13,18,.5)}
+.kv{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 12px;font-size:15px}
+.kv dt{color:var(--mut);font-weight:600;font-size:14px}.kv dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.busy{opacity:.6;pointer-events:none}
+@media print{.top,.subs,.foot,#toast,.noprint{display:none!important}main{padding:0}}
+td select{min-width:76px}
+td:first-child b{white-space:nowrap}
